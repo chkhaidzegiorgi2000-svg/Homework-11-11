@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.middle {
+  width: 700px;
+  height: 700px;
+  background: linear-gradient(to bottom right, rgb(0, 0, 255), rgb(0, 0, 0));
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  position: fixed;
+  z-index: 0;
+}
+
+.outer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, blue, rgb(0, 0, 0));
+  background: radial-gradient(circle, blue 0%, black 100%);
+}
+
+.inner {
+  width: 600px;
+  height: 600px;
+  background: linear-gradient(to bottom right, blue, rgb(0, 0, 0));
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  z-index: 2;
+  background: radial-gradient(circle, rgb(0, 0, 0) 0%, rgb(0, 0, 255) 100%);
+}
+
+.secondfilled {
+  width: 350px;
+  height: 10px;
+  background: linear-gradient(to bottom right, rgb(0, 0, 0), white);
+  border-radius: 10px;
+  border: solid black;
+  background: linear-gradient(to bottom right, #00ffff, #ffffff);
+}
+
+.secondtransparent {
+  background-color: rgba(0, 255, 255, 0);
+  height: 10px;
+  width: 200px;
+}
+
+.second {
+  width: 550px;
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  z-index: 4;
+}
+
+.minutefilled {
+  width: 325px;
+  height: 15px;
+  background: linear-gradient(
+    to bottom right,
+    rgb(0, 0, 0),
+    rgb(249, 149, 232)
+  );
+
+  border-radius: 10px;
+  border: solid black;
+  background: linear-gradient(to bottom right, #ff00ff, #f995e8);
+}
+
+.minutetransparent {
+  background-color: rgba(0, 255, 255, 0);
+  height: 15px;
+  width: 200px;
+}
+
+.minute {
+  width: 550px;
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+}
+
+.hourfilled {
+  width: 325px;
+  height: 20px;
+  background: linear-gradient(
+    to bottom right,
+    rgb(0, 0, 0),
+    rgb(149, 249, 249)
+  );
+
+  border-radius: 10px;
+  border: solid black;
+  background: linear-gradient(to bottom right, #00bfff, #95f9f9);
+}
+
+.hourtransparent {
+  background-color: rgba(0, 255, 255, 0);
+  height: 20px;
+  width: 200px;
+}
+
+.hour {
+  width: 550px;
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  z-index: 6;
+}
+
+.dot {
+  position: fixed;
+  z-index: 7;
+  width: 35px;
+  height: 35px;
+  background: radial-gradient(circle, blue 0%, black 100%);
+  border-radius: 100%;
+}
+
+.twelve,
+.ninethree,
+.six {
+  z-index: 3;
+  height: 700px;
+  width: 700px;
+}
+
+.ninethree {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.ninethree p {
+  margin: 0;
+  display: inline-block;
+  font-size: 45px;
+}
+
+.ninethree {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.twelve {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.six {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.twelve p,
+.six p {
+  margin: 0;
+  display: inline-block;
+  font-size: 45px;
+  color: white;
+}
+
+.secondfilled,
+.minutefilled,
+.hourfilled,
+.dot,
+.inner,
+.middle {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+.twelve p,
+.six p,
+.ninethree p {
+  margin: 0;
+  font-size: 45px;
+  color: #ffffff;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 15px #00ffff,
+    0 0 20px #ff00ff,
+    0 0 30px #ff00ff,
+    0 0 40px #ffffff;
+  transition: all 0.3s ease-in-out;
+  user-select: none;
+}
+
+.outer {
+  margin-right: -700px;
+}
+
+.leftpart {
+  width: 50vw;
+  height: 100vh;
+  position: fixed;
+  z-index: 100;
+  background-color: transparent;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.leftpartinside {
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 70px;
+  margin: 0;
+}
+h4 {
+  font-weight: 700;
+  font-size: 50px;
+  margin: 0;
+}
+
+.down {
+  display: grid;
+  grid-template-columns: repeat(1fr, 1fr);
+  padding-left: 50px;
+}
+
+.downleft {
+  display: grid;
+  grid-template-rows: repeat(1fr, 1fr);
+  width: 40vw;
+  background-color: white;
+  height: 50vh;
+}
+
+.subscribe {
+  display: grid;
+  grid-template-rows: 2fr 1fr 1fr 1fr 2fr;
+}
+
+h5 {
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.subscribebutton {
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: blue;
+  color: white;
+  transition: background-color 0.3s ease;
+  z-index: 900;
+  margin-top: 20px;
+}
+
+.subscribebutton:hover {
+  background-color: black;
+}
+
+.checkboxdiv {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 8px;
+  z-index: 900;
+}
+
+input {
+  border-radius: 10px;
+  padding: 20px;
+  z-index: 900;
+}
+
+.subscribe label {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.scrolldown {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-bottom: 300px;
+  align-items: center;
+}
+
+.scrolldown p {
+  font-size: 24px;
+}
